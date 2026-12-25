@@ -1,8 +1,9 @@
-﻿---
-title: About
+---
+title: about
 type: article
 visibility: visible
+nav: true
+navOrder: 1
 ---
 
-Welcome to my Chronicle blog. Edit this page in the CMS under **Pages**.
-
+Hi, I'm Enes! Welcome to my blog.

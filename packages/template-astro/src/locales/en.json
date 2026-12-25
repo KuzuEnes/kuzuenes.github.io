@@ -3,8 +3,8 @@
     "title": "Chronicle"
   },
   "nav": {
-    "home": "Home",
-    "posts": "Posts",
+    "home": "home",
+    "posts": "blog",
     "settings": "Settings",
     "about": "About",
     "legal": "Legal",
@@ -15,7 +15,7 @@
   },
   "inblog": {
     "toc-title": "Table of Contents",
-    "backToBlogs": "Back to Posts",
+    "backToBlogs": "Back to blog",
     "anonymousAuthor": "Anonymous",
     "moreAuthors": " +{count}",
     "wordSing": "{count} word",
