@@ -1,0 +1,15 @@
+enabled: true
+reading-experience:
+  readingExperience: true
+  endOfArticle:
+    share: true
+    shareChannels:
+      - twitter
+      - linkedin
+      - weibo
+    prevNextMode: both
+    prevNextScope: collection
+    prevNext: true
+    relatedPosts: true
+    authorCard: false
+    prevNextOrder: desc
