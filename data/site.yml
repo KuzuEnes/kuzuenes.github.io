@@ -7,8 +7,8 @@ contentModel: 1
 # ── 主板基础（非插件）──
 
 homepage:
-  siteName: Chronicle
-  siteDescription: Chronicle — a local-first, git-backed Jamstack blog.
+  siteName: MindForest
+  siteDescription: Slow down. Think deeper.
   icpNumber: ""
   homepageMode: split
   cardFlowMaxWidth: 1200
@@ -25,7 +25,6 @@ homepage:
     activity: true
 language:
   enabled:
-    - zh-CN
     - en
 appearance:
   colorScheme: follow
