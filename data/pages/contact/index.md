@@ -9,4 +9,4 @@ navOrder: 2
 You can reach me here:
 
 - **GitHub:** https://github.com/KuzuEnes
-- **Email:** mail@ornek.com
+- **Email:** eneskuzu2003@gmail.com
